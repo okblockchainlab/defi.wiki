@@ -1,15 +1,17 @@
 Welcome to the defi wiki!
 
-# decentralized exchange liquidity pool 
+# liquidity pool dex
+1. https://yearn.finance
+2. https://defipulse.com/balancer
+3. https://defipulse.com/curve-finance
+7. https://defipulse.com/uniswap-v1
 
-## 1. https://defipulse.com/kyber
-## 2. https://defipulse.com/balancer
-## 3. https://defipulse.com/curve-finance
-## 4. https://defipulse.com/deversifi
-## 5. https://defipulse.com/loopring
-## 6. https://defipulse.com/bancor
-## 7. https://defipulse.com/uniswap-v1
 
+# other dex
+- https://defipulse.com/kyber
+- https://defipulse.com/deversifi
+- https://defipulse.com/loopring
+- https://defipulse.com/bancor
 
 # others
 ## https://defipulse.com/wbtc
